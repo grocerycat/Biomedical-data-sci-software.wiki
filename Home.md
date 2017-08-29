@@ -1,5 +1,8 @@
 Welcome to the Biomedical-data-sci-software wiki!  
 
+Ciliburn: ccc14@duke.edu
+Xueqi Wang: xueqi.wang@duke.edu
+
 *  Unix Shell
 *  Text Editor
 *  Databases
